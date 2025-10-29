@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>IT SSU</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: white;
+            justify-content: center;
+            justify-items: center;
+            
+           
+        }
+        #body {
+            width: 600px;
+            max-width: 420px;
+            height: auto;
+            background-color:white;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0px 0px 3px black;
+            
+            
+        }
+        #header {
+            width: 500px;
+            max-width: 420PX;
+            height: 70px;
+            background-color: green;
+            display: flex;
+            gap: 5px;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            border-bottom: 5px solid white;
+            z-index: 1000;
+        }
+        #nav {
+            width: 70px;
+            height: 70px;
+            background-color: white;
+            border-bottom: 2px solid green;
+        }
+        #nav .fa-solid {
+            color: green;
+            font-size: 1.5rem;
+            padding: 8px;
+            cursor: pointer;
+            padding-top: 20px;
+        }
+        #h1 {
+            padding: 10px;
+            color: white;
+            text-align: center;
+        }
+        #h1 h3 {
+            text-shadow: 1px 1px 3px black;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 0.9rem;
+        }
+        #h1 p {
+            color: red;
+            font-size: 12px;
+        }
+        .logo img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+        }
+        .logo {
+            margin: 10px 0 0 15px;
+        }
+
+        /* Sidebar base state (hidden) */
+        #bar {
+            width: 160px;
+            height: auto;
+            background-color: grey;
+            position: fixed;
+            top: 70px;
+            opacity: 0;
+            transform: translateX(-2%);
+            transition: all 0.9s ease;
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+        }
+
+        /* Sidebar visible state */
+        #bar.show {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        #bar ul li {
+            list-style: none;
+            padding: 20px;
+        }
+
+        #bar ul li a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .active, #bar ul li:hover {
+            background-color:rgb(1, 99, 15);
+            box-shadow: 0px 0px 3px black;
+        }
+
+        #bar .fa-solid {
+            padding-right: 25px;
+        }
+        .main{
+            background-image: url(img5.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 100%;
+            height: auto;
+            margin-top: 70px;
+          
+        }
+        h1{
+            text-align: center;
+            padding: 20px;
+            color: white;
+            font-size: 1rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.box img{
+    width: 350px;
+    height: 500px;
+    border-radius: 10px;
+   
+
+}
+.box{
+    text-align: center;
+    margin-top: 40px;
+    
+}
+.boxs{
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    margin-top: 30px;
+   
+    
+
+}
+.footer{
+    background-color: green;
+    height: 90px;
+    width: 500px;
+    max-width: 420px;
+    
+   
+}
+
+P{
+    font-weight: 5rem;
+    margin-top: 5px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.fcon ul{
+    justify-content: center;
+    justify-items: center;
+    display: flex;
+    
+     
+    
+
+}
+.fcon ul li{
+    list-style: none;
+    margin: 20px 6px ;
+    
+    font-size: 1rem;
+    
+
+}
+.fcon ul li a{
+    text-decoration: none;
+    color: white;
+     width: 20px;
+    height: 20px;
+    box-shadow: 0px 0px 10px;
+    
+    background-color: transparent;
+
+   
+    border-radius: 50px;
+   
+   
+}
+.fcon ul li a:hover{
+     background-color: rgb(7, 7, 7);
+     font-size: 1.1rem;
+
+
+}
+.footer p{
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 0;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 12px;
+    color: white;
+}
+#last{
+    margin-bottom: 20px;
+}
+    </style>
+</head>
+<body>
+    <div id="body">
+        <div id="header">
+            <div id="nav">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="logo">
+                <img src="it.jpg" alt="">
+            </div>
+            <div id="h1">
+                <h3>INFORMATIN TECHNOLOGY SOKOTO STATE UNIVERSITY</h3>
+                <p>it all begins here...</p>
+            </div>
+        </div>
+
+        <div id="bar">
+            <ul>
+                <li class="active"><a href=""><i class="fa-solid fa-house"></i>HOME</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-address-card"></i>About</a></li>
+                <li><a href=""><i class="fa-solid fa-book"></i>Courses</a></li>
+                <li><a href=""><i class="fa-solid fa-clipboard-user"></i>Staff</a></li>
+                <li><a href=""><i class="fa-solid fa-bell"></i>Notification</a></li>
+                <li><a href=""><i class="fa-solid fa-phone"></i>Contact</a></li>
+                <li><a href=""><i class="fa-solid fa-user"></i>Student</a></li>
+                <li><a href=""><i class="fa-solid fa-gear"></i>setting</a></li>
+            </ul>
+        </div>
+       
+    
+
+        <div class="main">
+             <h1>Welcome to the Department of Information Technology <br>
+                 Sokoto State University <br> 
+                 Our mission is to empower students with the knowledge, 
+                 skills, and creativity needed to excel in the dynamic world of 
+                 technology <br> Explore our courses, meet our staff, and discover 
+                 opportunities to innovate and lead.</h1> 
+        </div>
+        <div class="boxs">
+            <div class="box">
+                <img src="img1.jpg" alt="">
+                <p>MALLAM SAHABI AYUBA ADAM</p>
+                
+                
+            </div>
+            
+             <div class="box">
+                <img src="img1.jpg" alt="">
+                <p>MALLAM SAHABI AYUBA ADAM</p>
+            </div>
+            
+            
+             <div class="box" id="last">
+                <img src="img1.jpg" alt="">
+                <p>MALLAM SAHABI AYUBA ADAM</p>
+            </div>
+
+        </div>
+    </div>
+
+
+    <div class="footer">
+        <p>@ AY SAHABEE copy right 2025 </p>
+        <div class="fcon">
+                    <ul>
+                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li> <a href="#"><i class="fa-brands fa-whatsapp"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li> <a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    </ul>
+                      </div>
+
+    </div>
+
+    <script>
+        const nav = document.getElementById('nav');
+        const bar = document.getElementById('bar');
+        const body = document.getElementById('body');
+
+        // Toggle sidebar visibility with animation
+        nav.addEventListener('click', function (event) {
+            event.stopPropagation();
+            bar.classList.toggle('show');
+        });
+
+        // Hide sidebar when clicking outside
+        body.addEventListener('click', function () {
+            bar.classList.remove('show');
+        });
+
+        // Prevent closing when clicking inside the sidebar
+        bar.addEventListener('click', function (event) {
+            event.stopPropagation();
+        });
+    </script>
+</body>
+</html>

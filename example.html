@@ -1,0 +1,52 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fixed Header Example</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Remove default spacing */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Fix the header to the top */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: green;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  z-index: 1000; /* keeps header above other elements */
+}
+
+/* Push main content below header */
+main {
+  margin-top: 80px; /* same as header height */
+  padding: 20px;
+  height: 2000px; /* just to show scroll effect */
+  background: #f4f4f4;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Fixed Header</h1>
+  </header>
+
+  <main>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse potenti...</p>
+    <p>Keep adding content to make it scroll...</p>
+    <p>...</p>
+  </main>
+</body>
+</html>
